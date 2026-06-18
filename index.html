@@ -436,31 +436,46 @@
 
     .checklist {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 12px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
     }
 
     .check {
-      display: flex;
-      gap: 10px;
-      align-items: flex-start;
-      min-height: 86px;
-      padding: 16px;
+      min-height: 100%;
+      padding: 28px;
       background: var(--white);
       border: 1px solid var(--line);
       border-radius: 8px;
-      color: #243936;
+      box-shadow: 0 12px 34px rgba(27, 48, 45, 0.06);
+    }
+
+    .check h3 {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .check h3::before {
+      content: "";
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      background: var(--gold);
+      flex: 0 0 auto;
+    }
+
+    .check ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      color: var(--muted);
       font-weight: 700;
     }
 
-    .check::before {
-      content: "";
-      flex: 0 0 auto;
-      width: 10px;
-      height: 10px;
-      margin-top: 8px;
-      border-radius: 3px;
-      background: var(--gold);
+    .check li {
+      padding: 9px 0;
+      border-top: 1px solid rgba(19, 35, 33, 0.09);
     }
 
     .faq-grid {
@@ -533,7 +548,7 @@
       }
 
       .checklist {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: 1fr;
       }
     }
 
@@ -747,26 +762,33 @@
         </div>
 
         <div class="checklist">
-          <div class="check">老师个人背景介绍</div>
-          <div class="check">教书年份与教学经验</div>
-          <div class="check">学历与专业资格</div>
-          <div class="check">成功案例与学生成绩</div>
-          <div class="check">Sejarah 教学理念</div>
-          <div class="check">线上或实体上课平台</div>
-          <div class="check">一对一、小班、大班或密集班</div>
-          <div class="check">重点讲解、做题与 KBAT 训练</div>
-          <div class="check">学费、报名费与资料费</div>
-          <div class="check">PDF 或实体教材安排</div>
-          <div class="check">课堂 replay 政策</div>
-          <div class="check">教学影片或试听影片</div>
-          <div class="check">学生或家长 testimonial</div>
-          <div class="check">notes、worksheet 或 slides sample</div>
-          <div class="check">课程时间表与开课日期</div>
-          <div class="check">适合 Form 1-3、SPM 或冲 A 学生</div>
-          <div class="check">报名后 admin 对接人</div>
-          <div class="check">收款银行资料</div>
-          <div class="check">老师希望强调的课程亮点</div>
-          <div class="check">其他补充安排</div>
+          <article class="check">
+            <h3>老师背景与信任资料</h3>
+            <ul>
+              <li>个人介绍、教学年份与主要教学对象</li>
+              <li>学历、专业资格或相关培训经历</li>
+              <li>成功案例、学生成绩进步与家长评价</li>
+              <li>老师希望学生和家长知道的优势</li>
+            </ul>
+          </article>
+          <article class="check">
+            <h3>课程内容与教学方式</h3>
+            <ul>
+              <li>Sejarah 教学理念与课程重点</li>
+              <li>线上或实体上课平台与班级模式</li>
+              <li>Past Year、KBAT、作文与结构题训练</li>
+              <li>教学影片、教材 sample 与课堂 replay 安排</li>
+            </ul>
+          </article>
+          <article class="check">
+            <h3>报名安排与交接资料</h3>
+            <ul>
+              <li>学费、报名费、资料费与教材收费</li>
+              <li>课程时间表、开课日期与适合学生群体</li>
+              <li>报名后 admin 对接人和 WhatsApp 联系方式</li>
+              <li>老师或中心的收款银行资料</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
